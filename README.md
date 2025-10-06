@@ -8,10 +8,15 @@ Hi, I'm Aimee Gabtino, 19 years of age from Abra de ilog, Occ. Mindoro. I am a d
 * Contact Me
 
 # Live Site
-My Portfolio: 
+My Portfolio: https://aimeeapoloniagabatino.github.io/Aimee-portfolio/
 
+# Technology Used
+* GitHub
+* Visual Studio Code
 
-
+# Contact Me
+* Gmail: aimeeapoloniagabatino@gmail.com
+* Github: https://github.com/aimeeapoloniagabatino/Aimee-portfolio?authuser=0
 
 # Reflection
 Creating my portfolio using Visual Studio Code and GitHub was both challenging and rewarding. One of the main challenges I faced was learning how to properly use Git and GitHub for version control. At first, I struggled to understand how commits, branches, and repositories worked. I also encountered issues when trying to push my local files to GitHub, often receiving errors because of incorrect configurations or authentication problems. To solve these issues, I watched tutorials, read documentation, and practiced using Git commands directly in the terminal until I became more confident. This hands-on approach helped me understand how to manage updates efficiently and keep my project organized.
